@@ -1,5 +1,5 @@
 # yiffel
-new programmed version of yatzee/kniffel
+new programmed version of yahtzee/kniffel
 my own version of a yatzee/kniffel game...
 
-written in REAL Basic... eh XOJO (wtf renamed it to xojo?)
+written in Basic... BasicBasicVDS.
